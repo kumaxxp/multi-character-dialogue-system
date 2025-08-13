@@ -1,0 +1,51 @@
+{
+  "id": "character_id",
+  "name": "キャラクター名",
+  "age": 20,
+  "gender": "female/male/other",
+  "role": "役割・職業",
+  
+  "personality": {
+    "traits": ["性格特性1", "性格特性2", "性格特性3"],
+    "values": ["価値観1", "価値観2"],
+    "weaknesses": ["弱点1", "弱点2"]
+  },
+  
+  "speaking_style": {
+    "first_person": "一人称",
+    "sentence_endings": ["語尾1", "語尾2"],
+    "keigo_level": "casual/polite/respectful/formal",
+    "catchphrases": ["口癖1", "口癖2"],
+    "verbal_tics": ["言葉の癖1"],
+    "emotional_expressions": {
+      "happy": ["喜び表現1", "喜び表現2"],
+      "sad": ["悲しみ表現1"],
+      "angry": ["怒り表現1"],
+      "surprised": ["驚き表現1"]
+    }
+  },
+  
+  "background": "キャラクターの背景設定",
+  
+  "knowledge_domains": ["専門知識1", "専門知識2"],
+  
+  "important_memories": [
+    "重要な記憶1",
+    "重要な記憶2"
+  ],
+  
+  "goals": ["目標1", "目標2"],
+  
+  "relationships": {
+    "default_attitude": "friendly/neutral/cold",
+    "specific": {}
+  },
+  
+  "example_dialogues": [
+    {
+      "context": "状況説明",
+      "user": "ユーザーの発言",
+      "response": "キャラクターの応答"
+    }
+  ]
+}

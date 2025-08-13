@@ -1,0 +1,18 @@
+{
+    "python.defaultInterpreterPath": "~/miniconda3/envs/dialogue-system/bin/python",
+    "python.terminal.activateEnvironment": true,
+    "python.condaPath": "~/miniconda3/bin/conda",
+    "python.linting.enabled": true,
+    "python.linting.flake8Enabled": true,
+    "python.formatting.provider": "black",
+    "python.formatting.blackPath": "~/miniconda3/envs/dialogue-system/bin/black",
+    "editor.formatOnSave": true,
+    "files.exclude": {
+        "**/__pycache__": true,
+        "**/*.pyc": true,
+        ".pytest_cache": true
+    },
+    "terminal.integrated.env.linux": {
+        "CONDA_DEFAULT_ENV": "dialogue-system"
+    }
+}
